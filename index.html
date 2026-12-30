@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ibobey01 | Oyun Hesaplarım</title>
+<meta name="claude:search" content="ibobey01 oyun hesapları sayfası. Minecraft, Steam, Roblox, Fortnite ve Valorant kullanıcı adları listelenir ve kopyalanabilir. Koyu temalı kişisel kart sayfası.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:#0e1020;color:#eef0ff;font-family:system-ui,sans-serif;display:flex;justify-content:center;align-items:center;padding:32px 16px}
+main{width:100%;max-width:440px}
+h1{text-align:center;font-size:2rem}
+p{text-align:center;color:#9ca0c4;margin:6px 0 24px}
+.k{display:flex;align-items:center;gap:12px;background:#191c34;border-left:5px solid var(--c);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.k div{flex:1;min-width:0}
+.k small{display:block;color:var(--c);font-weight:700;margin-bottom:2px}
+.k span{font-size:1.1rem;overflow-wrap:anywhere}
+button{background:#2a2e50;color:#eef0ff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+button:hover{background:#3a3f6c}
+</style>
+</head>
+<body>
+<main>
+<h1>ibobey01</h1>
+<p>Oyun hesaplarım</p>
+<div class="k" style="--c:#6cc349"><div><small>Minecraft</small><span>ibobey01</span></div><button>Kopyala</button></div>
+<div class="k" style="--c:#66c0f4"><div><small>Steam</small><span>1883672531</span></div><button>Kopyala</button></div>
+<div class="k" style="--c:#ff5c5c"><div><small>Roblox</small><span>ramke84</span></div><button>Kopyala</button></div>
+<div class="k" style="--c:#b57cff"><div><small>Fortnite</small><span>ψ NoName ψ</span></div><button>Kopyala</button></div>
+<div class="k" style="--c:#ff4655"><div><small>Valorant</small><span>SфпicNeon#21423</span></div><button>Kopyala</button></div>
+</main>
+<script>
+document.querySelectorAll('button').forEach(b=>b.onclick=async()=>{
+  const s=b.parentNode.querySelector('span');
+  try{await navigator.clipboard.writeText(s.textContent);b.textContent='Kopyalandı ✓'}
+  catch(e){getSelection().selectAllChildren(s);b.textContent='Seçildi'}
+  setTimeout(()=>b.textContent='Kopyala',1500);
+});
+</script>
+</body>
+</html>
